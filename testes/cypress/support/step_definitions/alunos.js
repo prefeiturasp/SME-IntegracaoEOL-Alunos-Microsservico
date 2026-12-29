@@ -346,6 +346,10 @@ And("o retorno dos alunos matriculados deve ser vazio", () => {
 And("o retorno dos alunos ativos da turma deve ser válido", () => {
   cy.get("@response").then((response) => {
     if (response.status === 200) {
+      expect(
+        response.body,
+        `a turma ${Cypress.env("CODIGO_TURMA")} deve possuir alunos ativos (verifique CODIGO_TURMA no .env)`,
+      ).to.be.an("array").that.is.not.empty;
       expect(response.body[0]).to.have.property("codigo_aluno");
       expect(response.body[0]).to.have.property("nome_aluno");
       expect(response.body[0]).to.have.property("data_nascimento");

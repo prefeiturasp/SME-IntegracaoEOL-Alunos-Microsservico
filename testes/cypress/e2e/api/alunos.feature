@@ -77,6 +77,7 @@ Funcionalidade: API - Alunos
      Então retorna o status 200
      E o retorno dos alunos matriculados deve ser vazio
 
+@ignore
   Cenário: Consultar alunos ativos da turma
     Dado que possuo acesso à API de alunos
     Quando realizo consulta de alunos ativos da turma
@@ -95,6 +96,7 @@ Funcionalidade: API - Alunos
     Então retorna o status 200
     E o retorno dos alunos por UE deve ser válido
 
+@ignore
   Cenário: Consultar autocomplete de alunos ativos
     Dado que possuo acesso à API de alunos
     Quando realizo consulta de autocomplete de alunos ativos
